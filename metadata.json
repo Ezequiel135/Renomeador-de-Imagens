@@ -1,0 +1,5 @@
+{
+  "name": "Renomeador de Imagens",
+  "description": "Ferramenta automática para renomear arquivos PNG e JPG: converte para minúsculas e substitui espaços por underscores.",
+  "requestFramePermissions": []
+}
